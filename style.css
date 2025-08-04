@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  /* Remove padding here to avoid height issues */
+  color: white;
+  background-image: url('sakura.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Add padding inside header and main containers instead */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  color: white;
+}
